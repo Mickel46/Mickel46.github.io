@@ -1,0 +1,10 @@
+title: Type Notes by DafontStyle
+description: Practical, no-fluff guides on fonts, typography, design and AI lettering, written by the DafontStyle team.
+url: "https://mickel46.github.io"
+baseurl: ""
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+author: DafontStyle Team
+lang: en
